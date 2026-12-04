@@ -1,0 +1,6 @@
+{
+  "name": "CivicFix",
+  "description": "Municipal public works citizen reporting, duplicate cluster synthesis, and dispatch dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
